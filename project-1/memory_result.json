@@ -1,0 +1,115 @@
+{
+  "model": "gemini-3.6-flash",
+  "usage": {
+    "prompt_tokens": 105,
+    "completion_tokens": 214,
+    "reasoning_tokens": 695,
+    "total_tokens": 1014
+  },
+  "rows": [
+    {
+      "id": "f-21",
+      "title": "Москва слезам не верит",
+      "year": 1980,
+      "model_year": 1979,
+      "minutes": 140,
+      "model_minutes": 150,
+      "year_ok": false,
+      "minutes_ok": false
+    },
+    {
+      "id": "f-10",
+      "title": "1+1",
+      "year": 2011,
+      "model_year": 2011,
+      "minutes": 112,
+      "model_minutes": 112,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-26",
+      "title": "Семь",
+      "year": 1995,
+      "model_year": 1995,
+      "minutes": 127,
+      "model_minutes": 127,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-42",
+      "title": "Достать ножи",
+      "year": 2019,
+      "model_year": 2019,
+      "minutes": 130,
+      "model_minutes": 130,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-04",
+      "title": "Криминальное чтиво",
+      "year": 1994,
+      "model_year": 1994,
+      "minutes": 154,
+      "model_minutes": 154,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-05",
+      "title": "Форрест Гамп",
+      "year": 1994,
+      "model_year": 1994,
+      "minutes": 142,
+      "model_minutes": 142,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-35",
+      "title": "Умница Уилл Хантинг",
+      "year": 1997,
+      "model_year": 1997,
+      "minutes": 126,
+      "model_minutes": 126,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-07",
+      "title": "Матрица",
+      "year": 1999,
+      "model_year": 1999,
+      "minutes": 136,
+      "model_minutes": 136,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-24",
+      "title": "Гладиатор",
+      "year": 2000,
+      "model_year": 2000,
+      "minutes": 155,
+      "model_minutes": 155,
+      "year_ok": true,
+      "minutes_ok": true
+    },
+    {
+      "id": "f-38",
+      "title": "Спасти рядового Райана",
+      "year": 1998,
+      "model_year": 1998,
+      "minutes": 169,
+      "model_minutes": 169,
+      "year_ok": true,
+      "minutes_ok": true
+    }
+  ],
+  "wrong_year": 1,
+  "wrong_minutes": 1,
+  "missing": 0,
+  "total": 2
+}
